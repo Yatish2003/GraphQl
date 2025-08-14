@@ -1,0 +1,41 @@
+# Query 1: Get all students with their teachers
+query GetAllStudents {
+  getAllStd {
+    id
+    name
+    age
+    teacher {
+      id
+      name
+      subject
+    }
+  }
+}
+
+# Query 2: Get all teachers only
+query GetAllTeachers {
+  getAllTeacher {
+    id
+    name
+    subject
+  }
+}
+
+# Query 3: Get only student names and teacher names
+query GetStudentTeacherNames {
+  getAllStd {
+    name
+    teacher {
+      name
+    }
+  }
+}
+
+# Query 4: Get students without teacher details
+query GetStudentsOnly {
+  getAllStd {
+    id
+    name
+    age
+  }
+}
